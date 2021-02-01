@@ -1,0 +1,1 @@
+Cesarstwo Qin - Państwo rozciągające się pomiędzy wieloma światami które poza swoim rdzennym obszarem obejmuje jedynie okolice dróg i miast cesarskich. 
