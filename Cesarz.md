@@ -1,0 +1,1 @@
+Cesarstwo rządzone jest przez Boskiego Cesarza. Cesarz rządząc z woli niebios dziesięciolecia czy stulecia aż do momentu gdy wstępuje do panteonu w Niebiańskim Królestwie by jako bóstwo sprawować opiekę nad swymi poddanymi u boku Pierwszego Cesarza. Władca pozbawiony tej łaski natomiast odchodzi w zapomnienie
