@@ -1,0 +1,1 @@
+Dijishi - miasto cesarskie na skrzyżownaniu dróg, siedziba prefekta. Miasto jest zarządzane przez vice prefekta (5a)
