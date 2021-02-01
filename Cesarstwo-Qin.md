@@ -1,1 +1,1 @@
-Cesarstwo Qin - Państwo rozciągające się pomiędzy wieloma światami które poza swoim rdzennym obszarem obejmuje jedynie okolice [[dróg|Cesarska Droga]] i miast cesarskich. Rządzone jest przez Boskiego Cesarza
+Cesarstwo Qin - Państwo rozciągające się pomiędzy wieloma światami które poza swoim rdzennym obszarem obejmuje jedynie okolice [[dróg|Cesarska Droga]] i miast cesarskich. Na czele państwa stoi Boski Cesarz a zarządza poprzez kastę urzędników - Mandarynów
