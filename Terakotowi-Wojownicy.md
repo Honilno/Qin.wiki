@@ -1,1 +1,1 @@
-Terakotowi Wojownicy to golemy z krzemionki tworzone w procesie alchemicznym przez kastę [[mandaryńskich|Mandaryni]] kapłanów. Zazwyczaj są formowane w regimenty po 1000 w miastach powiązanych z [[Frakcją Ziemi|Frakcja Ziemi]].
+Terakotowi Wojownicy to golemy z krzemionki tworzone w procesie alchemicznym przez kastę [[mandaryńskich|Mandaryni]] kapłanów. Zazwyczaj są formowane w [[regimenty|regiment]] po 1000 w miastach powiązanych z [[Frakcją Ziemi|Frakcja Ziemi]].
