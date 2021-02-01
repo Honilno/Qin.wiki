@@ -1,0 +1,1 @@
+Cesarska Droga - droga zbudowana na szczycie muru łącząca cesarskie miejscowości. Drogi są co najmniej szerokości 20' pozwalając na swobodne minięcie sie dwuch wozów. Wysokość muru jest to co najmniej 30'. Brzegi drogi są wykończone blankami. Zjazdy z dróg znajdują sie jedynie w cesarskich miejscowościach. Drogi cesarskie są zazwyczaj proste na olbrzymich odległościach.
