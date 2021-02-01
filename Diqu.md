@@ -1,1 +1,1 @@
-**Prefektura** (**Diqu**) to jednostka administracyjna cesarstwa obejmująca jedno miasto na skrzyżownaiu [[dróg cesarskich|Cesarska Droga] oraz tereny wzdłóż drug do połowy drogi do następnego dużego miasta. Prefekturą zarządza prefekt - zazwyczaj [[Mandaryn|Mandaryni]] o stopniu 4b. 
+**Prefektura** (**Diqu**) to jednostka administracyjna cesarstwa obejmująca jedno miasto na skrzyżownaiu [[dróg cesarskich|Cesarska Droga]] oraz tereny wzdłóż drug do połowy drogi do następnego dużego miasta. Prefekturą zarządza prefekt - zazwyczaj [[Mandaryn|Mandaryni]] o stopniu 4b. 
