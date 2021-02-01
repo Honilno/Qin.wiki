@@ -1,0 +1,1 @@
+Cesarstwo podzielone jest na prowincje (sheng). Te natomiast dzielą się na prefektury (diqu). Stolicą prefektury jest miasto na skrzyżowaniu dróg (dijishi) i obejmuje samo miasto oraz miejscowości na drogach aż do połowy odległości pomiędzy dijishi. Diqu dzielą się na powiaty (xian). Xian może być dzielnicą dijishi lub osobną miejscowością na drodze.
