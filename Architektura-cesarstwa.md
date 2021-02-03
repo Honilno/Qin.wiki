@@ -1,3 +1,6 @@
+# Miasta #
+Miasta cesarskie są podzielone na kwadratowe kwartały o wymiarach 750'x750'
+
 # Domy mieszkalne #
 Popularne typy domów mieszkalnych:
 - Domy komunalne [[Tulou|Tulou]] 
