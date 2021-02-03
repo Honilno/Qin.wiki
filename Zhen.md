@@ -1,0 +1,1 @@
+Zhen - dzielinca dużego [[Dijishi|Dijishi]] lub w rzadkich przypadkach [[Xianjishi|Xianjishi]].
