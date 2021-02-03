@@ -1,1 +1,1 @@
-Dijishi - miasto cesarskie na skrzyżownaniu dróg, siedziba prefekta. Miasto jest zarządzane przez vice prefekta (5a)
+Dijishi - miasto cesarskie na skrzyżownaniu dróg, siedziba prefekta. Miasto jest zarządzane przez vice prefekta (5a). Wieksze miasta są podzielone administracyjnie na dzielnice [[Zhen|Zhen]].
