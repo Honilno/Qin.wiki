@@ -1,0 +1,1 @@
+Xian - powiat obejmujący miasto [[Xianjishi|Xianjishi]] oraz kilka miejscowości [[Xiang|Xiang]].
