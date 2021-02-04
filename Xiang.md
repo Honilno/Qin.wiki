@@ -1,1 +1,2 @@
 Xiang - najmniejsza miejscowość znajdująca się na [[drogomurze|Cesarska Droga]]. Zazwyczaj jest ośrodkiem rolniczym. Rozlokowane są dość gęsto wzdłuż [[cesarskiej drogi|Cesarska Droga]] tak aby zapewnić optymalny dostęp do pól i pastwisk wzdłóż [[drogi|Cesarska Droga]]. Występują też Xiang górnicze czy zapewniające siłę roboczą kaminieołomom jeśli zasoby są blisko [[drogi|Cesarska Droga]].
+Typowe Xiang ma wielkość jednego standardowego [[kwartału|Kwartał]]. Większość ludności mieszka w kilku [[Tulou|Tulou]]. 
