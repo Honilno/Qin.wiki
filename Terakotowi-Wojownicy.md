@@ -5,3 +5,5 @@ Terakotowi żołnierze są zazwyczaj tworzeni o wzroście (10 [[chi|chi]]) i bud
 Wyposażeni są w standardową broń i uzbrojenie ochronne. Terakota jest odporna na cięcia ale jest dość krucha. Ze względu na to często stosowany jest pikowany kaftan czy słomiany płaszcz, nawet jeśli nie są wyposażeni w inny pancerz.
 Większość terakotowych  wojowników  jest w naturalnym kolorze wypalonej gliny ale niektórzy twórcy pokrywają posągi barwnym szkliwem. 
 Narażeni jednocześnie na wilgoć i mróz podlegają dość poważnej erozji, szkliwo jeśli nie jest popękane pozwala uniknąć tego problemu.
+
+Pierwszy cesarz właśnie dzięki terakotowym wojownikom mógł zgromadzić wystarczające siły by zjednoczyć królestwa w cesarstwo. Ich lojalność i posłuszeństwo dało mu wielką przewagę nad innymi władcami. Teraz cesarstwo może zaoszczędzić na utrzymaniu znacznego wojska choć wymaga to sporej początkowej inwestycji. 
