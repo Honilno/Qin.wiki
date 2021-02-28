@@ -1,2 +1,1 @@
-Welcome to the Qin wiki!
-[[Cesarstwo Qin|Cesarstwo Qin]]
+Witam na stronie opisującej świat do gry fabularnej którego centralnym motywem jest [[Cesarstwo Qin|Cesarstwo Qin]].
