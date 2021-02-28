@@ -1,1 +1,2 @@
 Terakotowi Wojownicy to golemy z krzemionki tworzone w procesie alchemicznym przez kastę [[mandaryńskich|Mandaryni]] kapłanów. Zazwyczaj są formowane w [[regimenty|regiment]] po 1000 w miastach powiązanych z [[Frakcją Ziemi|Frakcja Ziemi]].
+Terakotowi żołnierze są zazwyczaj tworzeni o wzroście (10 [[chi|chi]]) i budowie ciała typowego mieszkańca cesarstwa. 
