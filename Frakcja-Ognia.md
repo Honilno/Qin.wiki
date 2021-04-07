@@ -1,0 +1,1 @@
+Frakcja Ognia jest najbardziej postępową wśród [[frakcji elementarnych|Frakcje elementarne w Cesarstwie]]. Dąży do ciągłych zmian, udoskonalania, postępu. Kolor: czerwony.
