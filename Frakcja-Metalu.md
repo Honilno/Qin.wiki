@@ -1,0 +1,1 @@
+Frakcja metalu wyróżnia się wśród [[frakcji elmentarnych|Frakcje elementarne w Cesarstwie]] pragmatyzmem i rozsądkiem. Ochrona interesów Cesarstwa stoi dla nich wyżej od tradycyjnych wartości. Kolor: biały.
