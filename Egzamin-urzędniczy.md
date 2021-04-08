@@ -1,4 +1,4 @@
-Aby wstąpić w ramy  hierarchii [[mandaryńskich urzędników|Mandarynów]] trzeba dostąpić i zdać oficjalny egzamin. Do egzaminu mogą być dopuszczeni jedynie obywatele Cesarstwa.
+Aby wstąpić w ramy  hierarchii [[mandaryńskich urzędników|Mandaryni]] trzeba dostąpić i zdać oficjalny egzamin. Do egzaminu mogą być dopuszczeni jedynie obywatele Cesarstwa.
 Egzamin testuje następujące umiejętności:
 * Historię Cesarstwa
 * Religię Cesarstwa
