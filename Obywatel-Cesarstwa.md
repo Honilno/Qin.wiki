@@ -1,4 +1,4 @@
-Obywatel Cesarstwa jest kategorią osób wolnych mających pełną zdolność prawną na terytorium Cesarstwa. Obywatelem Cesarstwa jest osoba urodzona z małżeństwa obywateli cesarskich. Małżeństwo musi być wcześniej oficjalnie zawarte i zarejestrowane w archiwach. Przed ukończeniem pełnoletności trzeba również dopełnić obowiązku rejestracji. 
+Obywatel Cesarstwa jest kategorią osób wolnych mających pełną zdolność prawną na terytorium Cesarstwa. Obywatelem Cesarstwa jest osoba urodzona z małżeństwa obywateli lub [[rezydentów|Rezydent Cesarstwa]] cesarskich. Małżeństwo musi być wcześniej oficjalnie zawarte i zarejestrowane w archiwach. Przed ukończeniem pełnoletności trzeba również dopełnić obowiązku rejestracji. Rejestrowany musi się wykazać podstawową umiejętnością porozumiewania się językiem mandaryńskim.
 
 Prawa obywatela:
 * Prawo do swobodnego poruszania się po terytorium cesarskim oraz przekraczania jego granic. 
