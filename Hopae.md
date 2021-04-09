@@ -1,1 +1,3 @@
+Hopae to tabliczka z zapisanymi podstawowymi danymi osoby służąca jako dokument identyfikacyjny. Najprostsze są zrobione z drewna czy kości. Częstym materiałem do ich tworzenia jest również brąz czy kamień. Dla bogatszych osób czy mandarynów są wykonane z metali czy kamieni szlachetnych. Nierzadko są one również zabezpieczane magią.
+
 ![](http://community.fansshare.com/pic114/w/genealogy-of-the-goryeo-dynasty/1200/17221_hopae.jpg)
