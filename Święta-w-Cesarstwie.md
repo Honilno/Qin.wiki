@@ -3,13 +3,12 @@ W całym cesarstwie obchodzone są święta. Część najważniejszych świąt o
 Święta coroczne według kalendarza Centralnego świata:
 * [[Pierwszego Cesarza (nowy rok)|Święto Pierwszego Cesarza]]
 * [[Święto Latarni 元宵節|Święto Latarni]]
-* [[Święto Czyste i Jasne Qīngmíngjié 清明節|Święto Czyste i Jasne]]
 * [[Święto Smoczych Rydwanów|Święto Smoczych Rydwanów]]
 * [[Święto Duchów Przodków|Święto Duchów Przodków]]
 * [[Święto Księżyca|Święto Księżyca]]
 
 Święta coroczne według kalendarzy światów
-* [[Święto Wiosny (równonoc)|Święto Wiosny]]
+* [[Święto Czyste i Jasne Qīngmíngjié 清明節|Święto Czyste i Jasne]] (15 dni po równonocy)
 * [[Święto Płodności (najdłuższy dzień)|Święto Płodności]]
 * [[Święto Plonów (równonoc)|Święto Plonów]]
 * [[Święto Rodziny (najkrótszy dzień)|Święto Rodziny]] 
