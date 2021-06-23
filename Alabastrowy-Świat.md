@@ -1,0 +1,1 @@
+Alabastrowy Świat został zasiedlony dość późno i nie został opanowany jeszcze w całości. Był on miejscem wybuchu rebelii Macharasztańskich i kolejne wielkiej wojny z demonami. 
