@@ -1,2 +1,2 @@
 Jadeitowy Świat jest miejscem narodzin Cesarstwa. To tutaj urodził się pierwszy cesarz i dokonał połączenia trzech królestw z których powstało cesarstwo. Tu też znajduje się Boskie Miasto z siedzibą cesarza. 
-Świat ten jest unikalny pod wieloma względami. W najstarszej części cesarstwa obszary pomiędzy drogami cesarskimi też są objęte cesarską administracją. W Jadeitowym świecie jest 1000 [[Dishji|Dishji]].
+Świat ten jest unikalny pod wieloma względami. W najstarszej części cesarstwa obszary pomiędzy drogami cesarskimi też są objęte cesarską administracją. W Jadeitowym świecie jest 1000 [[Dijishi|Dijishi]].
