@@ -1,0 +1,1 @@
+Rubinowy świat jest jednym ze starszych cesarskich światów. Jest spowity w całości przez sieć dróg cesarskich. Cześć terenów dostałą się pod panowanie arystokracji czy domów kupieckich ale nie całość. Charakterystyczna cechą miejscowej flory są gigantyczne grzyby wielkości drzew. 
