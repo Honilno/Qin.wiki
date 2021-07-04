@@ -1,1 +1,1 @@
-[[Bursztynowy Lodowiec|Kampania:Bursztynowy Lodowiec]]
+[[Bursztynowy Lodowiec|Kampania: Bursztynowy Lodowiec]]
