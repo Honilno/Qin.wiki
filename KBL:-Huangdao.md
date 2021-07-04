@@ -4,6 +4,8 @@ Miasto prfekturalne ([[dijishi|Dijishi]]) w Marchii Północno-Zachodniej [[Burs
 
 Dzielnice
 * Centralna
+>*Świątynia
+
 * Handlowa
 * Pałacowa
 * Klasy Średniej
