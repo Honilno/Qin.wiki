@@ -1,5 +1,5 @@
 Kampanie
-
+![](https://github.com/Honilno/Qin/blob/master/zgrubna_huangdao.JPG)
 Bursztynowy Lodowiec
 Kampania przebiega w Cesarskim Bursztnowym Świecie. Na północno-zachodniej rubieży. Jak na wielu światach w ciągu ostatniej wojny z demonami Cesarstwo utraciło kilka  miast. Teraz po odbudowie zniszczeń w centrum cesarstwa, na jego rubieże zaczynają napływać osadnicy z pokolenia urodzonego już po wojnie. Pragną oni ziemi i swojego miejsca na świecie. 
 Graniczne miasto zaczyna nabierać na znaczeniu co powoduje że walka o władzę i wpływy zaczyna się intensyfikować. Niezbyt aktywne władze z frakcji Ziemi staną w obliczu prób podważenia ich kompetencji przez inne stronnictwa.
