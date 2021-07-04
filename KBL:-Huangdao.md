@@ -26,7 +26,7 @@ Dzielnice
 * Rezydencje arystokracji
 * Rezydencje wyższych urzędników
 * Rezydencja gościnna
-4. Klasy Średniej
+4. Średnia
 * Domy kupców , nauczycieli, niższych urzędników
 * Domy lekarzy i ich własne praktyki
 * Sklepy i warsztaty z produktami dla bogatych 
