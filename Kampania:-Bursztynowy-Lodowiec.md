@@ -11,9 +11,11 @@ Tengi handlujące niewolnikami  czekają okazji by zdobyć towar przy okazji dzi
 Arystokratyczne rody szukają dobrych posiadłości do przejęcia poza cesarskimi drogami. 
 Duchy niepogrzebanych przodków domagają się prawidłowego pochówku, zemsty czy zadośćuczynienia. Niektóre z nich nie chcą oddać klanowych Tulou obcym.  
 Nie wszystkie demony odeszły, nie wszystkie odejść mogły. 
-Wątki
-[[Cnotliwy Prefekt|KBL: Cnotliwy Prefekt]]
-[[Stary Żołnierz|KBL: Stary Żołnierz]]
-[[Ślad Czarnej Farby|KBL: Ślad Czarnej Farby]]
+
+Wątki:
+
+* [[Cnotliwy Prefekt|KBL: Cnotliwy Prefekt]]
+* [[Stary Żołnierz|KBL: Stary Żołnierz]]
+* [[Ślad Czarnej Farby|KBL: Ślad Czarnej Farby]]
 
  
