@@ -1,0 +1,1 @@
+Pojawił się kupiec na wysoko wykwalifikowanych brańców i zaawansowane komponenty do nekromancji. A do tego znikają starzy zdolni rzemieślnicy. 
