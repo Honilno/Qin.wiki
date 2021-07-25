@@ -8,6 +8,7 @@ Zapuszczone koszary
 
 Rytuał powitania i przypisania nowego dowódcy w świątyni - bardzo stary, inteligentny terakotowy żołnierz pełni tą funkcję wbrew przepisom. Głowy terakotowych żołnierzy  w których zachował się duch mają być ułożone na poduszkach w szyku jak pozostali żołnierze. Tablica z szlakiem bojowym.Tablice z listą zabitych  a na niej kontrowersyjnie imiona golemów. Oporni kapłani i nowi oficerowie nie chcą uznać fanaberii wiarusów. 
 
+一日三秋。(yī rì sānqiū) – “One day (seems like) three autumns.”
 Poszukiwanie klanu Xiashan. Udanie się do opuszczonego przez cesarstwo miasta i znalezienie przejętego przez obcych Tulou i zbezczeszczonej krypty. Trop uciekinierów, archiwa, groby ostatnich członków rodziny. Przodkowie zamienieni w nieumarłych
 
 Zapewnienie spokoju duchom przodków.
