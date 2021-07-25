@@ -21,5 +21,5 @@ Wątki:
 * [[Ziemie Utracone|KBL: Ziemie Utracone]]
 * [[Teng Antykwariuszy|KBL: Teng Antykwariuszy]]
 * [[Kolekcjoner Kunsztu|KBL: Kolekcjoner Kunsztu]]
-* [[Wieczny Głód Esencji|KBL: Wieczny Głód Esencji]
+* [[Wieczny Głód Esencji|KBL: Wieczny Głód Esencji]]
  
