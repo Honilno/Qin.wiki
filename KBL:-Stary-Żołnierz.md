@@ -13,6 +13,8 @@ Poszukiwanie klanu Xiashan. Udanie sie do opuszczonego przez cesarstwo miasta i 
 Zapewnienie spokoju duchom przodków.
 Sprowadzenie zwłok zmarłych poza siedzibą klanu.
 
+Co dalej z siedzibą klanu? Godni nowi gospodarze. 
+
 Rodzinne regalia - znaleźć rodzinną magiczną broń , zbroję i rytualne naczynia. 
 
 Jian jest już kompletnie ślepy i nie będzie można tego już długo ukrywać
