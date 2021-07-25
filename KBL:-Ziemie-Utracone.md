@@ -1,0 +1,1 @@
+Utracone miasta nie stały przez lata po wojnach puste, a miejscowe ludy przegonione ze swoich siedzib zasiedliły je i wykorzystują po dziś dzień. Teraz gdy cesarskim dekretem mają one być przywrócone pod cesarską administracje trzeba rozwiązać konflikt z dzikimi lokatorami. Czy to będzie pacyfikacja czy negocjacje to zależy od zręczności i rozwagi lokalnych mandarynów. 
