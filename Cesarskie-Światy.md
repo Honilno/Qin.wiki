@@ -5,7 +5,7 @@ Najważniejsze światy cesarstwa
 * [[Perłowy|Perłowy Świat]]
 * [[Alabastrowy|Alabastrowy Świat]]
 * [[Bursztynowy|Bursztynowy Świat]]
-* [[Emeraldowy|Emeraldowy Świat]]
+* [[Szmaragdowy|Szmaragdowy Świat]]
 * [[Rubinowy|Rubinowy Świat]]
 
 Jest więcej światów do których prowadzą portale oraz, w których zaczęło się cesarskie osadnictwo ale mają one mniejsze znaczenie
