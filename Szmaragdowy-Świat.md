@@ -1,0 +1,1 @@
+Szmaragdowy świat jest w całości objęty cesarskimi drogami ale większość terytoriów pomiędzy drogami pozostaje niezależna. Świat jest pokryty młodą górzystą rzeźbą terenu i bardzo duże obszary pokryte są intensywną dziką przyrodą. 
