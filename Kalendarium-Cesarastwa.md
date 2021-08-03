@@ -2,7 +2,7 @@
 
 x1 - Zakończenie tworzenia sieci dróg Jadeitowego świata
 
-x2 - Początek ekspansji w [[Szmaragdowym świecie\Szmaragdowy Świat]]
+x2 - Początek ekspansji w [[Szmaragdowym świecie|Szmaragdowy Świat]]
 
 X3 - początek ekspansji w Perłowym świecie
 
