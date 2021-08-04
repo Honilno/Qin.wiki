@@ -1,1 +1,1 @@
-z
+[[Trucizna|Legenda o Pierwszym Cesarzu: Trucizna]] 
