@@ -45,3 +45,14 @@ wynik/szansa na wynik [%]/szansa na wynik >= [%]
 9	1.1	3.9
 
 >9	2.8	
+
+# Testy umiejętności
+Umiejętność testuje się poprzez standardowy rzut. Wynik dodaje się do wartości umiejętności i porównuje z poziomem trudności:
+trywialne 3
+proste 6
+typowe 9
+trudne 12
+bardzo trudne 15
+ekstremalnie trudne 20
+szalone 30
+absurdalne 50
