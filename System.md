@@ -87,3 +87,24 @@ Metal Jang - Mądrość
 Woda Jin - Charyzma
 
 Woda Jang - Spostrzegawczość
+# Dziedziny
+Z cechami są powiązane dziedziny które postać może opanować:
+Drewno Jin - Siła: Broń biała, walka wręcz, atletyka
+
+Drewno Jang - Wytrzymałość: Stamina, Odporność,  
+
+Ogień Jin - Zręczność: strzelanie, gimnastyka
+
+Ogień Jang - Szybkość: Uniki
+
+Ziemia Jin - Wola: Moc
+
+Ziemia Jang - Wytrwałość: Odporność na magię
+
+Metal Jin - Inteligencja:  
+
+Metal Jang - Mądrość: Wiedza
+
+Woda Jin - Charyzma: Wpływ, Sztuka
+
+Woda Jang - Percepcja: Spostrzegawczość, odczytanie intencji, uważność
