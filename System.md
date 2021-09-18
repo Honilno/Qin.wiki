@@ -89,6 +89,7 @@ Woda Jin - Charyzma
 Woda Jang - Spostrzegawczość
 # Dziedziny
 Z cechami są powiązane dziedziny które postać może opanować:
+
 Drewno Jin - Siła: Broń biała, walka wręcz, atletyka
 
 Drewno Jang - Wytrzymałość: Stamina, Odporność,  
