@@ -64,3 +64,16 @@ ekstremalnie trudne 20
 szalone 30
 
 absurdalne 50
+
+# Cechy
+Pięć par cech reprezentujących pasywny i aktywny aspekt danego żywiołu.
+Drewno Jin - Siła
+Drewno Jang - Wytrzymałość
+Ogień Jin - Zręczność
+Ogień Jang - Szybkość
+Ziemia Jin - Wola
+Ziemia Jang - Wytrwałość
+Metal Jin - Inteligencja
+Metal Jang - Mądrość
+Woda Jin - Charyzma
+Woda Jang - Spostrzegawczość
