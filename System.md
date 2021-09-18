@@ -95,16 +95,16 @@ Drewno Jang - Wytrzymałość: Stamina, Odporność,
 
 Ogień Jin - Zręczność: strzelanie, gimnastyka
 
-Ogień Jang - Szybkość: Uniki
+Ogień Jang - Szybkość: Uniki, prędkość ruchu
 
-Ziemia Jin - Wola: Moc
+Ziemia Jin - Wola: Moc, Magia
 
 Ziemia Jang - Wytrwałość: Odporność na magię
 
-Metal Jin - Inteligencja:  
+Metal Jin - Inteligencja: inżynieria, medycyna
 
 Metal Jang - Mądrość: Wiedza
 
 Woda Jin - Charyzma: Wpływ, Sztuka
 
-Woda Jang - Percepcja: Spostrzegawczość, odczytanie intencji, uważność
+Woda Jang - Percepcja: Spostrzegawczość, odczytanie intencji, 
