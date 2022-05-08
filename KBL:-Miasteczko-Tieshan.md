@@ -1,3 +1,3 @@
 [[Kampania: Bursztynowy Lodowiec|Kampania: Bursztynowy Lodowiec]]
 
-Miasteczko powiatowe([[Xianjishi|Xianjishi]]) Tieshan znajduje się na wschód od [[Huangdao|KBL: Huangdao]] 
+Miasteczko powiatowe([[Xianjishi|Xianjishi]]) Tieshan znajduje się na wschód od [[Huangdao|KBL: Huangdao]]. Dobrze rozwinięte centrum rolnicze jak również rzemieślnicze. Znajdujące się blisko w dolinie rzeki Trajli znajdują się bogate złoża gliny świetnie nadające się do wyrobu ceramiki jak i złoża żelaza. Tieshan jest żródłem dachówek oraz sztabek żelaza na całą okolicę. 
