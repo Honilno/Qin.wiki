@@ -9,4 +9,7 @@ Zapotrzebowanie na dachówki z Huangdao powoduje chęć rozbudowania manufaktury
 Handel i przemyt z ludami poza drogą staje się coraz intensywniejszy. 
 Część bogatszych rodów coraz poważniej interesuje się przejęciem ziemi poza cesarskim pasem na północ i na południe od drogi.
 Awanse mandaryńskie.
+
+Na czele miasteczka jest Sub-prefekt. Do tego szef straży miejskiej, szef straży granicznej, prokurator, poborca podatkowy, konserwator muru, urzędnik ziemski, celnik, urzędnik do spraw ludności, sędzia, skarbnik, urzędnik do spraw religii i pochówku. 
  
+Przestepstwa w miasteczku. Malwersacje na konserwacji muru - gorszej jakości cegła i dachówka. Urzędnik ziemski przymyka oko na większy obszar obsiany niż zadeklarowany co łączy się z niższymi podatkami oraz omijaniem ceł i przemytem. Straż graniczna przymyka oko na przemyt. Urzędnik do spraw ludności nadaje prawa rezydenta za łapówki. Szef straży miejskiej pomija szkolenia a część strażników pracuje gdzie indziej a i tak dostaje żołd pomniejszony o łapówkę. Sędzia wypuszcza małym wyrokiem ludzi Tengu dominującego w tym miasteczku za łapówki ale i pod szantażem. Skarbnik zbyt często wypisuje straty w magazynach związanych z zepsuciem się czy szkodnikami a tak naprawdę upłynnia towar.  
