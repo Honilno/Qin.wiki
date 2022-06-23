@@ -1,0 +1,1 @@
+Wielkie wojny z demonami zaczęły się od inwazji Cesarstwa na [[Nefrytowy świat|Nefrytowy Świat]]. Walki o przejecie tego świata znane są pod nazwą Pierwszej Wielkiej Wojny z Demonami w skrócie Pierwszej Wielkiej Wojny. Rozgrywała się ona głównie na Nefrytowym świecie choć było kilkanaście pomniejszych inwazji demonów na światy cesarskie.
