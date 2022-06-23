@@ -1,0 +1,1 @@
+Druga [[Wielka Wojna z Demonami|Wielkie Wojny z Demonami]] wybuchła około 500 lat po zdobyciu [[Nefrytowego Świata|Nefrytowy Świat]] i toczyła się głównie na [[Jadeitowym|Jadeitowy Świat]]  i [[Nefrytowym|Nefrytowy Świat]]. Inwazja na [[Jadeitowy|Jadeitowy Świat]] świat zmusiła Cesarstwo do wzmocnienia magicznych zabezpieczeń przed inwazjami z otchłani i innych planów. 
