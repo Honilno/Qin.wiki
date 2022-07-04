@@ -2,6 +2,8 @@
 
 Miasto prfekturalne ([[dijishi|Dijishi]]) w Marchii Północno-Zachodniej [[Bursztynowego Świata|Bursztynowy Świat]]
 
+Średnie miesięczne temperatury -3 do 24 C.
+
 Dzielnice
 1. Centralna
 * Świątynia
