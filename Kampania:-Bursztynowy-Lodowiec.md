@@ -24,9 +24,9 @@ Wątki:
 * [[Wieczny Głód Esencji|KBL: Wieczny Głód Esencji]]
 
 Średnie Temperatury miesięczne:
-[[Huangdao|KBL: Huangdao]] -3 do 24
-Przełęcze w północnych górach -10 do 11 
-Północne wybrzeże -2 do 20
-Południowe wybrzeże -1 do 22
-Centralny wschód -5 do 24 
+* [[Huangdao|KBL: Huangdao]] -3 do 24
+* Przełęcze w północnych górach -10 do 11 
+* Północne wybrzeże -2 do 20
+* Południowe wybrzeże -1 do 22
+* Centralny wschód -5 do 24 
  
