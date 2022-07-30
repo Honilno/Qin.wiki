@@ -6,7 +6,7 @@ Początek Cesarstwu dało zjednoczenie dwunastu plemion pod wodzą Pierwszego Ce
 * 龍族 (Lóngzú) [[Plemię Smoka|Plemię Smoka]]
 * 蛇族 (Shézú) [[Plemię Węża|Plemię Węża]]
 * 馬族 (Mǎzú) [[Plemię Konia|Plemię Konia]]
-* 羊族 (Yángzú) [[Plemię Owcy|Plemię Owcy]]
+* 羊族 (Yángzú) [[Plemię Kozła|Plemię Kozła]]
 * 猴族 (Hóuzú) [[Plemię Małpy|Plemię Małpy]]
 * 雞族 (Jīzú) [[Plemię Koguta|Plemię Koguta]]
 * 狗族 (Gǒuzú) [[Plemię Psa|Plemię Psa]]
