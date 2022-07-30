@@ -1,3 +1,3 @@
-豬族 (Zhūzú) Plemię Świni
+豬族 (Zhūzú) Plemię Świni - jedno z pierwszych [[dwunastu plemion|Dwanaście plemion]] [[Cesarstwa|Cesarstwo Qin]]
 
 Yin Woda
