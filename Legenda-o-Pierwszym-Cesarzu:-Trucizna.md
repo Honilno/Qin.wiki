@@ -5,3 +5,6 @@ Qin Ming po wielu latach wędrówki w poszukiwaniu oświecenia wracał z powrote
 Qin Ming ruszył dalej i niedługo dotarł do zabudowań. Zobaczył jak odziany w zbroję młodzieniec bije kijem wieśniaka.
 - Czym ten człowiek zawinił, że spotkała go taka kara - zapytał.
 - Nie wtrącaj się starcze bo też dostaniesz kije!
+
+
+Banda wojowników napadła wioskę w poszukiwaniu ryżu i kosztowności. Biją starszego wioski żebym im powiedział gdzie to jest. Qin Ming ratuje starszego ale zbóje i tak plądrują wioskę i biorą sobie najładniejsze kobiety. One zatruwają wino które piją z zbójami i umierają razem z nimi. Qin Ming wraca ze starszym do wioski ale potrafi uratować tylko niektóre z nich. 
