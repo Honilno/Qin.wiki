@@ -1,0 +1,1 @@
+Chłopi dotarli w głębokie góry gdzie Szlachcie ich już nie ścigali, i skarżą się, że potrzebują płaskiego terenu żeby uprawiać ryż i proso. Pierwszy cesarz przeprasza ducha góry i pomaga  chłopom stworzyć tarasy które są kawałkiem płaskiego terenu na stoku góry. 
