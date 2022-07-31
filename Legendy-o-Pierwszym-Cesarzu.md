@@ -1,1 +1,6 @@
 [[Trucizna|Legenda o Pierwszym Cesarzu: Trucizna]] 
+[[Zdrada Brata|Legenda o Pierwszym Cesarzu: Zdrada Brata]]
+[[Syn Szlachcica|Legenda o Pierwszym Cesarzu: Syn Szlachcica]]
+[[Ucieczka w Góry|Legenda o Pierwszym Cesarzu: Ucieczka w Góry]]
+[[Terakotowy Żołnierz|Legenda o Pierwszym Cesarzu: Terakotowy Żołnierz]]
+[[Górskie Tarasy|Legenda o Pierwszym Cesarzu: Górskie Tarasy]]
