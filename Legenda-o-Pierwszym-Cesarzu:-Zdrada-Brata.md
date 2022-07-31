@@ -1,0 +1,1 @@
+Kiedy Pierwszy Cesarz utworzył zręby państwa jego młodszy brat chciał to zagarnąć dla siebie i próbował go zabić. Pierwszy Cesarz został uratowany i skazał brata na wieczne potępienie. Nigdy nie umrze a każdy zagrożenie cesarstwa będzie odczuwał jako ból.
