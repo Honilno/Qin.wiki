@@ -1,0 +1,1 @@
+Uciekając z chłopami w góry ścigany przez żądnego zemsty Szlachcica napotyka wartką górską rzekę. Przekonuje ducha góry by ten wysunął palec i stworzył most nad rzeką żeby mogli uciec. 
