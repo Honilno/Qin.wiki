@@ -7,13 +7,15 @@ Miasto prfekturalne ([[dijishi|Dijishi]]) w Marchii Północno-Zachodniej [[Burs
 Dzielnice
 1. Centralna
 * Świątynia
-* Cmentarz
-* Urząd miejski
-* Siedziba Policji
+* Cmentarz centralny
+* Urząd miejski/Ratusz
+* Siedziba Policji, Straż i Prokuratura
 * Przedstawicielstwo Cesarskie
 * Archiwum miejskie
 * Akademia
 * Szpital
+* Pałac Prefekta
+* Skarbiec
 2. Handlowa
 * Targ żywności
 * Targ zwierząt
@@ -24,7 +26,6 @@ Dzielnice
 * Kasyna
 * Palarnie opium
 3. Pałacowa
-* Pałac prefekta
 * Rezydencje arystokracji
 * Rezydencje wyższych urzędników
 * Rezydencja gościnna
