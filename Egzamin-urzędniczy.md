@@ -5,6 +5,6 @@ Egzamin testuje następujące umiejętności:
 * Kaligrafię
 * Prawo
 * Matematykę
-
+Do tego też inne umiejętności związane ze specjalnością.
 Na każdy kolejny poziom urzędniczy trzeba zdać egzamin. 
 Poziom trudności egzaminów rośnie wraz z stopniem w hierarchii.
