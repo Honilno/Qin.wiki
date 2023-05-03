@@ -27,4 +27,5 @@ x10 - Sieć drug obejmuje całość Rubinowego Świata
 6624-6636 - IV Rebeli maharsztańskiej rozpoczyna wojnę z wielką inwazją Demonów 
 
 6636 - Cesarz Guang Sui zostaje oskarżony o utratę błogosławieństwa niebios w skutek IV Rebeli maharsztańskiej oraz kilkunastu innych podobnych zdarzeń na terenie całego ceasrstwa. Początek Wojny Czarnego Lotosu - wojna domowa w cesarstwie przeciw panującej dynastii Sui. Wielka Alabstrowa armii Xen Lu przystępuje do Stowarzyszenia Czarnego Lotosu i wypowiada posłuszeństwo cesarzowi. 
+
 6670 - Po latach wojny Cesarz zostaje obalony a Xen Lu zostaje obwołany cesarzem 
