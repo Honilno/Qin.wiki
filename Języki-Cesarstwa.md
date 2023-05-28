@@ -5,4 +5,7 @@ W Cesarstwie są dwa główne wspólne języki oraz wiele narzeczy oraz popularn
 * Archaiczne formy języków 12 plemion
 * Język Staroelficki - Faradin, określany gdzieniegdzie jako język wędrowców
 * Krasnoludzki runiczny - używany w formie pisanej, oczytywanie charakterystyczne dla danego regionu czy świata
-*  
+* Zaghaarr - język demonów maszyn. Wiele słów w opisach konstruktów i ich działaniu są zapożyczone z tego języka
+* Smoczy język, używany w transkrypcji na humanoidlane możliwości głosowe. 
+
+ 
