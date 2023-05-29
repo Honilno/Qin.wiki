@@ -2,6 +2,7 @@ Alchemia pięciu żywiołów bazuje na energii żywiołów zawartych w materii. 
 * Infuzja - wydobycie z esencji z surowca
 * Destylacja - zwiększa koncentrację wszystkich żywiołów w esencji
 * Rozcieńczanie - zmniejsza koncentrację wszystkich żywiołów w esencji
+* Zmieszanie - połączenie dwóch esencji
 * Aktywacja cyklu tworzenia sheng (生) - zwiększa koncentrację jednych żywiołów kosztem innych wedle porządku cyklu tworzenia
 * Aktywacja cyklu zniszczenia ke (克) - redukuje wzajemnie koncentrację żywiołów w cyklu niszczenia
 
@@ -16,10 +17,21 @@ Proces mający zwiększyć koncentrację żywiołu poprzez redukcję ilości. Dw
 ## Rozcieńczanie ## 
 Proces odwrotny do destylacji. Dodając rozpuszczalnika (alkohol, olej, woda) zwiększa się dwukrotnie ilość dawek redukując koncentrację o 1. Jeżeli koncentracja spadnie poniżej 1 nie można odzyskać z powrotem tego żywiołu przy pomocy destylacji. 
 
+## Zmieszanie ##
+Połączenie dwóch takich samych dawek różnych esencji. Poziom koncentracji żywiołów jest większym z obydwu esencji pomniejszony o 1.  Jeśli obie esencje miały taki sam poziom koncentracji jakiegoś żywiołu to nie jest on pomniejszany. W wyniku zmieszani powstają dwie dawki wynikowej esencji.
+
 ## Aktywacja cyklu tworzenia sheng (生) ##
-Proces w którym aktywuje się cykl tworzenia żywiołów. Do esencji bazowej dodaje się drugą esencję (katalizator) która ma zasilić zwiększenie koncentracji o 1. W wyniku tej operacji ilość dawek esencji bazowej pozostaje niezmieniona a esencja katalizatora (w tej samej ilości) zostaje zużyta. Koncentracja zasilającego żywiołu w katalizatorze musi być co najmniej taka sama jak w esencji bazowej żeby aktywować przemianę.  
+Proces w którym aktywuje się cykl tworzenia żywiołów. Do esencji bazowej dodaje się drugą esencję (katalizator) która ma zasilić zwiększenie koncentracji o 1. Koncentracja zasilającego żywiołu w katalizatorze musi być co najmniej taka sama jak w esencji bazowej żeby aktywować przemianę.  W wyniku tej operacji ilość dawek esencji bazowej pozostaje niezmieniona a esencja katalizatora (w tej samej ilości) zostaje zużyta.  
 * Drewno zasila Ogień  - koncentracja Ognia wzrasta kosztem Drewna katalizatora.
-* Ogień zostawia po sobie Ziemię - koncentracja Ziemi kosztem Ognia katalizatora.
+* Ogień zostawia po sobie Ziemię - koncentracja Ziemi wzrasta kosztem Ognia katalizatora.
 * Ziemia rodzi Metal - koncentracja Metalu rośnie kosztem Ziemi katalizatora.
 * Metal zbiera Wodę - koncentracja Wody wzrasta kosztem Metalu katalizatora.
 * Woda żywi Drewno - koncentracja Drewna rośnie kosztem Wody katalizatora. 
+
+## Aktywacja cyklu zniszczenia ke (克) ##
+Proces w którym aktywuje się proces niszczenia żywiołów. Do esencji bazowej dodaje się drugą esencję (reagent) która ma zredukować koncentrację żywiołów bazowej esencji. Jeżeli reagent miał co najmniej tą samą koncentrację niszczącego żywiołu co żywioł bazowej esencji to jego koncentracja jest zredukowana do 0. Jeżeli reagent miał koncentrację niszczącego żywiołu o 1 niższą od żywiołu bazowej esencji to jego koncentracja jest zredukowana o 1. W wyniku tej operacji ilość dawek esencji bazowej pozostaje niezmieniona a esencja reagenta (w tej samej ilości) zostaje zużyta.
+* Drewno rozdziela ziemię - koncentracji Ziemi spada pod wpływem Drewna reagenta
+* Ziemia pochłania Wodę - koncentracji Wody spada pod wpływem Ziemi reagenta
+* Woda gasi Ogień - koncentracji Ognia spada pod wpływem Wody reagenta
+* Ogień topi Metal - koncentracji Metalu spada pod wpływem Ognia reagenta
+* Metal tnie Drewno - koncentracji Drewna spada pod wpływem Metalu reagenta
