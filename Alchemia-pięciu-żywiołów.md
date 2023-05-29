@@ -35,3 +35,6 @@ Proces w którym aktywuje się proces niszczenia żywiołów. Do esencji bazowej
 * Woda gasi Ogień - koncentracji Ognia spada pod wpływem Wody reagenta
 * Ogień topi Metal - koncentracji Metalu spada pod wpływem Ognia reagenta
 * Metal tnie Drewno - koncentracji Drewna spada pod wpływem Metalu reagenta
+
+## Cykl anihilacji ##
+Zazwyczaj niepożądany efekt gdy w esencji wyzwala się gwałtowny cykl zniszczenia.
