@@ -1,0 +1,3 @@
+[[Kampania: Bursztynowy Lodowiec|Kampania: Bursztynowy Lodowiec]]
+
+Uciekinierzy w trakcie wielkiej wojny z demonami schronili się w miastach dalej od frontu. Spora grupa uchodźców z okolic Hunagdao zatrzymała siew Zhenshulin - stolicy Marchii Zachodniej Bursztynowego świata gdzie znajduje się portal. Znające się sprzed czasów wojny rodziny przetrzebione przez katastrofę połączyły siew klany i razem występowały do urzędów o przydziały ziem i lokacji w mieście. Jedna z grup skupiła się wokół rodziny Wang z plemienia Smoka której udało się uciec z pożogi wojennej  ze sporą ilością gotówki.
