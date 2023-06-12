@@ -7,3 +7,6 @@ Jednostki wagi:
 Przeliczniki:
 * 1 qian srebra = 100 Wen [RM: 1sp]
 * 1 qian złota = 1 tael srebra = 1000 Wen  [RM: 1 gp] 
+
+Obok monet występują pieniądze papierowe które są podstawą obrotu pieniądza w urzędach. Wartość ich jest wyrażona w Wen. W sytuacji kryzysu pieniądz papierowy może nie być na wolnym rynku równoważny monetom ze względu na zbyt duże wydatki urzędów. 
+
