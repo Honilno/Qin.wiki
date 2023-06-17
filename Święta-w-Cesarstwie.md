@@ -8,11 +8,12 @@ W całym cesarstwie obchodzone są święta. Część najważniejszych świąt o
 * [[Święto Księżyca|Święto Księżyca]]
 
 Święta coroczne według kalendarzy światów
-* [[Święto Odrodzenia Słońca (najkrótszy dzień)|Święto Odrodzenia Słońca]] - Nowy Rok
-* [[Święto Wiosny|Święto Wiosny]]
+
+* [[Święto Wiosny|Święto Wiosny]] - Nowy Rok
 * [[Święto Czyste i Jasne Qīngmíngjié 清明節|Święto Czyste i Jasne]] (równonoc wiosenna)
 * [[Święto Płodności (najdłuższy dzień)|Święto Płodności]]
 * [[Święto Plonów (równonoc jesienna)|Święto Plonów]]
+* [[Święto Odrodzenia Słońca (najkrótszy dzień)|Święto Odrodzenia Słońca]] 
 
 
 Święta lokalne
