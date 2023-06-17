@@ -1,3 +1,3 @@
 Bursztynowy Świat należy do młodszych [[cesarskich światów|Cesarskie Światy]]. Jeszcze do wielu terenów cesarstwo nie dotarło. Zwarte fragmenty lądu skupione są przede wszystkim w północnej części planety, a lodowce sięgają dość daleko na południe. Cesarstwo jeszcze nie rozprzestrzeniło się na wyspy. W północnych krainach wydobywa się tu wiele bursztynu. 
 
-[[Kalendarz Bursztynowego Świata|Kalendarz Bursztynowego Świata]
+[[Kalendarz Bursztynowego Świata|Kalendarz Bursztynowego Świata]]
