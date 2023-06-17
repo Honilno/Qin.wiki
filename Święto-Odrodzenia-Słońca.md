@@ -1,0 +1,1 @@
+Święto Odrodzenia Słońca jest początkiem roku w każdym świecie cesarskim. Obchodzone jest w najkrótszym dniu w roku (na półkuli północnej). Jest to święto poświęcone rodzinie i trwa dwa tygodnie. Pierwszy dzień spędza siew najbliższym gronie gdzie najważniejszym punktem jest kolacja. W kolejnych dniach wizytuje się dalszą rodzinę. 
