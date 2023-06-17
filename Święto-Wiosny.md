@@ -1,0 +1,1 @@
+Święto Wiosny - Nowy rok w Cesarstwie dla każdego świata odbywa się w innym czasie i jest powiązany ze zbliżającym się terminem pierwszych prac polowych. Wigilia Święta Wiosny jest zwana Świętem Latarni. W tym dniu w miastach i wioskach na ulicach wywieszane są kolorowe lampiony. W samym nowym roku odbywają się kolorowe parady i huczne zabawy często trwające kilka dni.
