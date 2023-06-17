@@ -1,0 +1,1 @@
+Rok w [[Bursztynowym Świecie|Bursztynowy Świat]] trwa 560 dni. Jest podzielony na 16 miesięcy po 35 dni. Najkrótszy dzień roku na północnej półkuli pokrywa się z analogicznym dniem na [[Jadeitowym Świecie|Jadeitowy Świat]] w roku 5201 gdy udało się dzięki koniunkcji otworzyć pierwszy duży portal pomiędzy światami.  
