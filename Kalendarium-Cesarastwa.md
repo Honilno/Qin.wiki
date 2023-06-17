@@ -14,7 +14,7 @@ x5 + 300  - Przegnanie demonów z Nefrytowego Świata
 
 x6 - Sieć dróg obejmuje cały Emeraldowy Świat
 
-x7 - Początek ekspansji na Bursztynowy Świat
+5201 - Początek ekspansji na [[Bursztynowy Świat|Bursztynowy Świat]]
 
 x8 - Początek ekspansji na Alabastrowy Świat
 
