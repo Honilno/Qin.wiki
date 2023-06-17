@@ -1,0 +1,1 @@
+Rok na Jadeitowym Świecie trwa 336 dni. jest podzielony na 12 miesięcy po 28 dni każdy (4 tygodnie)
