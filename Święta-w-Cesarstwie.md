@@ -1,4 +1,4 @@
-W całym cesarstwie obchodzone są święta. Część najważniejszych świąt odbywa się cyklicznie według kalendarza [[Centralnego Świata|Centralny Świat]]. Część z nich odbywa się co roku, a cześć jest związana z wieloletnimi cyklami. 
+W całym cesarstwie obchodzone są święta. Część najważniejszych świąt odbywa się cyklicznie według [[kalendarza centralnego świata|Kalendarz Jadeitowego Świata]]. Część z nich odbywa się co roku, a cześć jest związana z wieloletnimi cyklami. 
 
 Święta coroczne według kalendarza Centralnego świata:
 * [[Pierwszego Cesarza |Święto Pierwszego Cesarza]]
