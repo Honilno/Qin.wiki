@@ -9,3 +9,5 @@ Jadeitowy Świat jest miejscem narodzin Cesarstwa. To tutaj urodził się pierws
 * Wszystkie obszary pomiędzy cesarskimi drogami są mocno zintegrowane z Cesarstwem i rządzone przez arystokracje Cesarstwa. 
 * Arystokracja wywodząca się przede wszystkim z rodzin cesarzy ma wyjątkowo duże znaczenie w tym świecie i konkuruje o wpływy z administracją. W pozostałych światach ma znacznie mniejsze znaczenie. 
 * Jadeitowy świat jest zawsze głodny surowców, przedmiotów zbytku, magicznych komponentów, antyków. Jest natomiast źródłem najlepszych wyrobów rzemieślniczych uczonych tekstów oraz spragnionych swojej ziemi osadników.  
+
+[[Kalendarz Jadeitowego Świata|Kalendarz Jadeitowego Świata]]
