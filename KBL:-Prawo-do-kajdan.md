@@ -17,5 +17,15 @@ Sekwencja zdarzeń w kluczowym dniu:
 * najpóźniej popołudnie drużyna dociera do Rogatki/faktorii handlowej
 * grupa młodych nordów obserwuje faktorię
 * wiadomość o ogłoszeniu zmian w prawie dociera do Nordów
-* póżne popołudnie Nordowie próbują sprzedać elfickie kobiety i dzieci do faktorii handlowej
+* dodatkowi celnicy przybywają na rogatkę żeby pomóc w sprawnym odprawianiu niewolników
+* późne popołudnie Nordowie próbują sprzedać elfickie kobiety i dzieci do faktorii handlowej
 * oddział elfów z Gildii Siły Życia pojawia się w okolicy rogatki i się tam ukrywają
+* decyzja czy skończyć ewakuację faktorii handlowej przed lub po zmroku. 
+* zmrok - jeśli ewakuacja kończy się po zmroku dochodzi do próby wymuszenia haraczu przez grupę  nordów - może dojść do bójki
+* grupa młodych nordów co wcześniej obserwowali factorię  gdy zrobi się ciemno próbują się włamać do factorii - jeśli gracze będą starać się jej bronić może dość do bójki.
+* Oddział z Gildii Siły życia przemyka się za granicę
+* W okolicy rogatki pojawia się karawana kilku wozów i dodatkowy oddział ludzi z Gildii Siły Życia, przygotowują się do skucia i procesowania niewolników. 
+* 2-3 godziny po zmroku rozpoczyna się atak elfów - wykonaj rzut jak im idzie. 
+* jeśli Elfom idzie dobrze to do rogatki dochodzą pierwsze grupy niewolników z cywilnych domów
+* jeśli Elfom idzie średnio to pojawiają się jakieś walki w okolicy Rogatki ale Elfy wciąż mają przewagę z ewentualnymi posiłkami z obozu - gracze mogą dołączyć.
+* jeśli elfom idzie źle oddział Gildii Siły Życia  w walce wycofuje się na rogatkę - może dojść do walki na rogatce i zaangażowania cesarskich strażników
