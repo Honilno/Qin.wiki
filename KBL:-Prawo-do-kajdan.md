@@ -22,10 +22,16 @@ Sekwencja zdarzeń w kluczowym dniu:
 * oddział elfów z Gildii Siły Życia pojawia się w okolicy rogatki i się tam ukrywają
 * decyzja czy skończyć ewakuację faktorii handlowej przed lub po zmroku. 
 * zmrok - jeśli ewakuacja kończy się po zmroku dochodzi do próby wymuszenia haraczu przez grupę  nordów - może dojść do bójki
-* grupa młodych nordów co wcześniej obserwowali factorię  gdy zrobi się ciemno próbują się włamać do factorii - jeśli gracze będą starać się jej bronić może dość do bójki.
+* grupa młodych nordów co wcześniej obserwowali factorię  gdy zrobi się ciemno próbują się włamać do factorii - jeśli gracze będą starać się jej bronić może dojść do bójki.
 * Oddział z Gildii Siły życia przemyka się za granicę
 * W okolicy rogatki pojawia się karawana kilku wozów i dodatkowy oddział ludzi z Gildii Siły Życia, przygotowują się do skucia i procesowania niewolników. 
 * 2-3 godziny po zmroku rozpoczyna się atak elfów - wykonaj rzut jak im idzie. 
 * jeśli Elfom idzie dobrze to do rogatki dochodzą pierwsze grupy niewolników z cywilnych domów
 * jeśli Elfom idzie średnio to pojawiają się jakieś walki w okolicy Rogatki ale Elfy wciąż mają przewagę z ewentualnymi posiłkami z obozu - gracze mogą dołączyć.
 * jeśli elfom idzie źle oddział Gildii Siły Życia  w walce wycofuje się na rogatkę - może dojść do walki na rogatce i zaangażowania cesarskich strażników
+* factorie zostają podpalone w trakcie walk przez nordów lub leśne elfy
+* grupa Nordów omijając rogatkę przekładają się na teren cesarski - zwiadowcy ich obserwują. Nordowie chcą odbić jakąś mała grupkę niewolników - gracze mogą się dołączyć do walki. 
+* środek nocy - drugi rzut na sukces elfów, jeśłi po poprzedniej porażce nastąpiłą kolejna porażka to akcja się sypie i elfy się wycofują. W innych przypadkach szybciej lub później wygrywają i łapią więcej lub mniej niewolników. Gracze mogą zaangażować się w walki. 
+* na granicy pojawia się grupa z Zakonu Sztandaru wolności i przedstawiając dokumenty kontroli celnej próbują sabotować płynne odprawianie niewolników. Jeśli ich akcja pójdzie dobrze a Elfom nie szło gładko może to doprowadzić do odbicia części niewolników w okolicy rogatki. 
+* od późnej nocy do rana niewolnicy są zakuwani przygotowane są dokumenty celne i są odprowadzani do Zhenshulin
+* rano przychodzi oddział z Zhenshulin żeby zmienić wartę na rogatce.
