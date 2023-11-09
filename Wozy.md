@@ -12,3 +12,4 @@ Wóz taki jest ciągnięty przez jedno zwierze czy magiczną istotę:
 - nieumarłe zwierzę pociągowe
 
 w zależności od użytego zwierzęcia pociągowego pojemność wozu waha się od 500 do 3000 [[tsin|tsin]]. Najczęściej do transportu ciężkiego ładunku są używane woły ciągnące wozy o ładowności 2000 [[tsin|tsin]]. 
+Charakteryzują się dużą manewrowością i są w stanie zakręcić praktycznie w miejscu dzięki niezależnie kręcącym się kołom. Jest to szczególnie istotne gdy chce się zawrócić na wąskiej cesarskiej drodze. 
