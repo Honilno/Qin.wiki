@@ -7,4 +7,4 @@ Wóz taki jest ciągnięty przez jedno zwierze czy magiczną istotę:
 - metalowy konstrukt
 - nieumarłe zwierzę pociągowe
 
-w zależności od użytego zwierzęcia pociągowego pojemność wozu waha się od 250 do 1500 kg. Najczęściej do transportu cięzkiego ładunku są używane woły ciągnące wozy o ładowności 1000 kg. 
+w zależności od użytego zwierzęcia pociągowego pojemność wozu waha się od 250 do 1500 kg. Najczęściej do transportu ciężkiego ładunku są używane woły ciągnące wozy o ładowności 1000 kg. 
