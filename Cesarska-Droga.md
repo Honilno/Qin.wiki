@@ -4,4 +4,5 @@ W wnętrze muru nierzadko wbudowany jest akwedukt.
 Na długich płaskich odcinkach o dużym ruchu towarów w środek drogi jest wbudowany kanał dla barek zasilany w wodę przez strumienie czy rzeczki spływające z wzgórz. Niekiedy dla niedużych różnic wysokości stosuje się śluzy na takich kanałach.
 Nachylenie typowej drogi nie przekracza 5%. Gdy ukształtowanie terenu jest bardziej strome stosuje się na powierzchni schody dostępne jedynie dla pieszych i zwierząt jucznych. W miejscu gdzie się zaczynają takie schody znajduje się miejscowość przystosowana do przeładunku towaru. Jeżeli odległość nie jest zbyt duża stosowane są obok tego tunele o małym nachyleniu.  
 Z rzadka stosuje się serpentyny przy czym cały obszar serpentyny jest ufortyfikowany. 
+Co około 100 [[bu|bu]] znajduje się wieża. Mają one wrota którymi można zablokować drogę. na szczycie wieży są zazwyczaj pomieszczenia do zakwaterowania żołnierzy a na  szczycie jest kadź z olejem lub chrustem dla ogłoszenia alarmu. Stosuje się również sygnalizacje różnokolorowymi flagami wciąganymi na maszt.  
 
