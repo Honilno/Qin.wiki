@@ -1,4 +1,4 @@
-Podstawowym środkiem transportu na cesarskich drogach są dwukołowe wozy. Rozstaw kół to 1.5 m.
+Podstawowym środkiem transportu na cesarskich drogach są dwukołowe wozy. Rozstaw kół to 9 [[chi|chi]].
 Wóz taki jest ciągnięty przez jedno zwierze czy magiczną istotę:
 - osioł
 - koń
