@@ -1,4 +1,8 @@
+
 Podstawowym środkiem transportu na cesarskich drogach są dwukołowe wozy. Rozstaw kół to 9 [[chi|chi]] (1.5 [[bu|bu]]).
+
+![](https://github.com/Honilno/Qin/blob/master/zgrubna_huangdao.JPG)
+
 Wóz taki jest ciągnięty przez jedno zwierze czy magiczną istotę:
 - osioł
 - koń
