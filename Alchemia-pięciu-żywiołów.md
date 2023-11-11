@@ -21,7 +21,7 @@ Proces odwrotny do destylacji. Dodając rozpuszczalnika (alkohol, olej, woda) zw
 Połączenie dwóch takich samych dawek różnych esencji. Poziom koncentracji żywiołów jest większym z obydwu esencji pomniejszony o 1.  Jeśli obie esencje miały taki sam poziom koncentracji jakiegoś żywiołu to nie jest on pomniejszany. W wyniku zmieszania powstają dwie dawki wynikowej esencji.
 
 ## Aktywacja cyklu tworzenia sheng (生) ##
-Proces w którym aktywuje się cykl tworzenia żywiołów. Do esencji bazowej dodaje się drugą esencję (katalizator) która ma zasilić zwiększenie koncentracji o 1. Koncentracja zasilającego żywiołu w katalizatorze musi być co najmniej taka sama jak w esencji bazowej żeby aktywować przemianę.  W wyniku tej operacji ilość dawek esencji bazowej pozostaje niezmieniona a esencja katalizatora (w tej samej ilości) zostaje zużyta.  
+Proces w którym aktywuje się cykl tworzenia żywiołów. Do esencji bazowej dodaje się drugą esencję (katalizator) która ma zasilić zwiększenie koncentracji żywiołów o 1. Koncentracje zasilających żywiołów w katalizatorze muszą być co najmniej takie same jak w esencji bazowej żeby aktywować przemianę dla danego żywiołu.  W wyniku tej operacji ilość dawek esencji bazowej pozostaje niezmieniona a esencja katalizatora (w tej samej ilości) zostaje zużyta.  
 * Drewno zasila Ogień  - koncentracja Ognia wzrasta kosztem Drewna katalizatora.
 * Ogień zostawia po sobie Ziemię - koncentracja Ziemi wzrasta kosztem Ognia katalizatora.
 * Ziemia rodzi Metal - koncentracja Metalu rośnie kosztem Ziemi katalizatora.
