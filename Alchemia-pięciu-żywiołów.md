@@ -18,7 +18,7 @@ Proces mający zwiększyć koncentrację żywiołu poprzez redukcję ilości. Dw
 Proces odwrotny do destylacji. Dodając rozpuszczalnika (alkohol, olej, woda) zwiększa się dwukrotnie ilość dawek redukując koncentrację o 1. Jeżeli koncentracja spadnie poniżej 1 nie można odzyskać z powrotem tego żywiołu przy pomocy destylacji. 
 
 ## Zmieszanie ##
-Połączenie dwóch takich samych dawek różnych esencji. Poziom koncentracji żywiołów jest większym z obydwu esencji pomniejszony o 1.  Jeśli obie esencje miały taki sam poziom koncentracji jakiegoś żywiołu to nie jest on pomniejszany. W wyniku zmieszani powstają dwie dawki wynikowej esencji.
+Połączenie dwóch takich samych dawek różnych esencji. Poziom koncentracji żywiołów jest większym z obydwu esencji pomniejszony o 1.  Jeśli obie esencje miały taki sam poziom koncentracji jakiegoś żywiołu to nie jest on pomniejszany. W wyniku zmieszania powstają dwie dawki wynikowej esencji.
 
 ## Aktywacja cyklu tworzenia sheng (生) ##
 Proces w którym aktywuje się cykl tworzenia żywiołów. Do esencji bazowej dodaje się drugą esencję (katalizator) która ma zasilić zwiększenie koncentracji o 1. Koncentracja zasilającego żywiołu w katalizatorze musi być co najmniej taka sama jak w esencji bazowej żeby aktywować przemianę.  W wyniku tej operacji ilość dawek esencji bazowej pozostaje niezmieniona a esencja katalizatora (w tej samej ilości) zostaje zużyta.  
