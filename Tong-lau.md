@@ -5,4 +5,4 @@ Tong lau to typowy szeregowy budynek miejski. Najczęściej budynek ma front o s
 
 ![](https://github.com/Honilno/Qin/blob/master/4df37653d665ac89c21312e712a56525.jpg)
 
-Kwartał składa się z dwóch rzędów budynków zwróconych do siebie tyłami. Na rogach kwartału zazwyczaj umieszczone takie lokale jak oberże, łaźnie, domy publiczne czy palarnie opium.  
+Kwartał składa się z dwóch rzędów budynków zwróconych do siebie tyłami. Na rogach kwartału zazwyczaj umieszczone takie lokale jak oberże, łaźnie, domy publiczne czy palarnie opium.  Zdarza sie,że w kwartale wymieszane są Tong lau z niedużymi Siheyuan ( 12 na 24 bu). Kwartał jest wielkości około 100 na 50 bu. 
