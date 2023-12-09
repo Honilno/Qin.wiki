@@ -2,7 +2,9 @@
 
 Relacje z frakcjami są określone liczbowo w poziomach. Zmieniają się wraz z wydarzeniami i interakcjami drużyny z daną frakcja. Relacje określone są przede wszystkim dla drużyny jako całości ale w niektórych sytuacjach gdy drużyna nie jest jednolita można je określać również dla pojedynczych graczy czy podzielić drużynę na grupy. Zazwyczaj poziom relacji drużyny do danej frakcji startuje od 0. 
 Relacja z daną frakcją rośnie wraz z ilością zadań jakie dla tej frakcji są wykonywane. Wejście na poziom relacji wymaga tyle zadań ile wynosi wartość poziomu oraz żeby co najmniej jedno z nich było również tego poziomu trudności. 
-Przykład: Aby przejść z poziomu 2 na poziom 3 relacji trzeba wykonać 3 zadania przy czym co najmniej jedno zadanie poziomu 3.    
+
+_Przykład: Aby przejść z poziomu 2 na poziom 3 relacji trzeba wykonać 3 zadania przy czym co najmniej jedno zadanie poziomu 3. _   
+
 Poziom relacji pozwala na korzystanie z pomocy danej frakcji przez drużynę. O ile nie jest to nadużywane (około raz na akt) to usługi te są darmowe. Jednocześnie członkowie frakcji mogą oczekiwać by takie zadania drużyna miała dla nich wykonać a nieuzasadniona odpowiednio odmowa może kosztować osłabienie relacji. Zadania poziomu aktualnej relacji lub niższych nie doliczają się do puli i nie powodują dalszego wzrostu poziomu. 
 Przykład:  Jeśli relacje są na poziomie 2 to zadania dające 1 lub 2 punkty nie są doliczane do puli. Jeżeli zadań jest wiele to od około trzeciego na jeden akt znów zaczyna się je liczyć do puli, po prostu gracze biorą udział w większej operacji ale są sterowani ręcznie, czy są nadmiernie wykorzystywani.  Powinna istnieć symetria pomiędzy tym co drużyna oczekuje od frakcji a frakcja od drużyny. Jedna przysługa na akt, o poziomie mniejszym lub równym poziomowi relacji, zdaje się odpowiednia jeżeli w ostatnim czasie drużyna z analogicznej pomocy korzystała.
 
