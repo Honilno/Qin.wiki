@@ -6,18 +6,23 @@ Relacja z daną frakcją rośnie wraz z ilością zadań jakie dla tej frakcji s
 _Przykład: Aby przejść z poziomu 2 na poziom 3 relacji trzeba wykonać 3 zadania przy czym co najmniej jedno zadanie poziomu 3._   
 
 Poziom relacji pozwala na korzystanie z pomocy danej frakcji przez drużynę. O ile nie jest to nadużywane (około raz na akt) to usługi te są darmowe. Jednocześnie członkowie frakcji mogą oczekiwać by takie zadania drużyna miała dla nich wykonać a nieuzasadniona odpowiednio odmowa może kosztować osłabienie relacji. Zadania poziomu aktualnej relacji lub niższych nie doliczają się do puli i nie powodują dalszego wzrostu poziomu. 
-_Przykład:  Jeśli relacje są na poziomie 2 to zadania dające 1 lub 2 punkty nie są doliczane do puli._ Jeżeli zadań jest wiele to od około trzeciego na jeden akt znów zaczyna się je liczyć do puli, po prostu gracze biorą udział w większej operacji ale są sterowani ręcznie, czy są nadmiernie wykorzystywani.  Powinna istnieć symetria pomiędzy tym co drużyna oczekuje od frakcji a frakcja od drużyny. Jedna przysługa na akt, o poziomie mniejszym lub równym poziomowi relacji, zdaje się odpowiednia jeżeli w ostatnim czasie drużyna z analogicznej pomocy korzystała.
+
+_Przykład:  Jeśli relacje są na poziomie 2 to zadania dające 1 lub 2 punkty nie są doliczane do puli._
+Jeżeli zadań jest wiele to od około trzeciego na jeden akt znów zaczyna się je liczyć do puli, po prostu gracze biorą udział w większej operacji ale są sterowani ręcznie, czy są nadmiernie wykorzystywani.  Powinna istnieć symetria pomiędzy tym co drużyna oczekuje od frakcji a frakcja od drużyny. Jedna przysługa na akt, o poziomie mniejszym lub równym poziomowi relacji, zdaje się odpowiednia jeżeli w ostatnim czasie drużyna z analogicznej pomocy korzystała.
 
 Nieuzasadniona odmowa wykonania zadania, niewykonanie zadania, którego się drużyna podjęła, drobna zniewaga czy obstrukcja działań frakcji skutkuje osłabieniem relacji. Za każdą taką sytuację odejmuje się z puli jedno wykonane zadanie. Jeżeli pula jest pusta to poziom relacji spada o 1 a  w puli znajdzie się tyle przysług ile wynosi nowy poziom relacji.
 Działania wrogie wobec frakcji dużo szybciej niszczą relację. Zazwyczaj na koniec aktu podsumowuje się działania drużyny i określa sumaryczny poziom wrogich akcji wobec frakcji. Poziom wrogiej akcji odejmuje się wtedy od poziomu relacji. W ten sposób relacja może spaść tylko do 0. 
-Przykład: Poziom relacji był 4, drużyna wykonała wrogie akcje oszacowane na poziom 2. Pod koniec aktu poziom relacji spada do 2. 
+
+_Przykład: Poziom relacji był 4, drużyna wykonała wrogie akcje oszacowane na poziom 2. Pod koniec aktu poziom relacji spada do 2._
+ 
 Poziom relacji może być ujemny. Sytuacja jest analogiczna tyle, że w miejsce puli zasług pojawia się pula wrogich działań. Ilość wrogich działań, o poziomie co najmniej ujemnej wartości poziomu relacji, potrzebnych by obniżyć poziom relacji jest równe poziomowi do jakiego ma być relacja obniżona. 
 Przykład: Obniżenie relacji z -3 do -4 będzie skutkiem 4 wrogich akcji o poziomie 4. 
 Wrogie działania ze strony drużyny powinny wywoływać wrogie działania ze strony frakcji na analogicznym poziomie wrogości. 
-Naprawa relacji z ujemnego poziomu do 0 jest analogiczna do niszczenia pozytywnej relacji. Poziom pozytywnej akcji redukuje poziom wrogości frakcji. 
-Przykład: Drużyna mająca poziom relacji -4 wykonuje pozytywną akcję dla frakcji na poziomie 2. Poziom relacji wzrasta do -2.  
+Naprawa relacji z ujemnego poziomu do 0 jest analogiczna do niszczenia pozytywnej relacji. Poziom pozytywnej akcji redukuje poziom wrogości frakcji.
+ 
+_Przykład: Drużyna mająca poziom relacji -4 wykonuje pozytywną akcję dla frakcji na poziomie 2. Poziom relacji wzrasta do -2._  
 
-Komentarz: Relacje maja opierać się na wymianie usług lub ciosów. Doprowadzenie do neutralnych stosunków z dobrej jak i złej relacji ma być relatywnie proste. Podbicie poziomu relacji czy poziomu wrogości wymaga coraz większej ilości działań. Wysoki poziom wrogości ( około -4) znaczy że frakcja aktywnie próbuje zniszczyć drużynę. Wysoki poziom relacji daje możliwość działania drużyny w dużej mierze bez ponoszenia kosztów na codzienne sprawy. 
+_Komentarz: Relacje maja opierać się na wymianie usług lub ciosów. Doprowadzenie do neutralnych stosunków z dobrej jak i złej relacji ma być relatywnie proste. Podbicie poziomu relacji czy poziomu wrogości wymaga coraz większej ilości działań. Wysoki poziom wrogości ( około -4) znaczy że frakcja aktywnie próbuje zniszczyć drużynę. Wysoki poziom relacji daje możliwość działania drużyny w dużej mierze bez ponoszenia kosztów na codzienne sprawy._ 
 
 Poziom zadania jest analogiczny do stopnia mandaryna dla którego byłoby to służbowe zadanie. Na przykład mandaryn pierwszego poziomu w hierarchii militarnej to dziesiętnik piechoty. Zadanie bojowe odpowiednie dla 10 szeregowych piechurów milicji czy straży przy niewielkim ryzyku jest poziomu pierwszego.  
  
