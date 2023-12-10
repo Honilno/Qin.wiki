@@ -1,5 +1,3 @@
-# Relacje z frakcjami 
-
 Relacje z frakcjami są określone liczbowo w poziomach. Zmieniają się wraz z wydarzeniami i interakcjami drużyny z daną frakcja. Relacje określone są przede wszystkim dla drużyny jako całości ale w niektórych sytuacjach gdy drużyna nie jest jednolita można je określać również dla pojedynczych graczy czy podzielić drużynę na grupy. Zazwyczaj poziom relacji drużyny do danej frakcji startuje od 0. 
 Relacja z daną frakcją rośnie wraz z ilością zadań jakie dla tej frakcji są wykonywane. Wejście na poziom relacji wymaga tyle zadań ile wynosi wartość poziomu oraz żeby co najmniej jedno z nich było również tego poziomu trudności. 
 
