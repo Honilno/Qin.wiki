@@ -35,19 +35,22 @@ Poziom 1
 - Pobicie kogoś
 - drobna kradzież
 - zapewnienie schronienia/noclegu w skromnych warunkach (wspólna sala)
+
 Poziom 2
 - pilnowanie budynku  lub eskorta wozu na terenie cesarstwa poza miastem
 - eskorta karawany na murodrodze
 - mała operacja wywiadowcza, kilka źródeł w tej samej okolicy
 - napad z kradzieżą
 - zapewnienie schronienia/noclegu w przyzwoitych warunkach (osobny pokój)
+
 Poziom 3
 - pilnowanie budynku lub eskorta wozu poza terenem cesarskim
 - zabicie kogoś
 - eskorta karawany  na terenie cesarstwa poza murodorgą 
 - średnia operacja wywiadowcza, dużo źródeł w danej lokalizacji i kilka spoza
 - włamanie z kradzieżą
-- zapewnienie schronienia/ noclegu w luksusowych warunkach ( dobry pokój dla każdej osoby) 
+- zapewnienie schronienia/ noclegu w luksusowych warunkach ( dobry pokój dla każdej osoby)
+ 
 Poziom 4
 - eskorta karawany poza terenem cesarskim
 - eskorta wozu na terenie ogarniętym wojną
