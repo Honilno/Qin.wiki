@@ -8,6 +8,7 @@ _Przykład: Aby przejść z poziomu 2 na poziom 3 relacji trzeba wykonać 3 zada
 Poziom relacji pozwala na korzystanie z pomocy danej frakcji przez drużynę. O ile nie jest to nadużywane (około raz na akt) to usługi o poziomie nie większym niż poziom relacji są darmowe. Jednocześnie członkowie frakcji mogą oczekiwać by zadania o poziomie nie wyższym niż poziomu relacji drużyna miała dla nich wykonać a nieuzasadniona odpowiednio odmowa może kosztować osłabienie relacji. Zadania poziomu aktualnej relacji lub niższych nie doliczają się do puli i nie powodują dalszego wzrostu poziomu. 
 
 _Przykład:  Jeśli relacje są na poziomie 2 to zadania dające 1 lub 2 punkty nie są doliczane do puli._
+
 Jeżeli zadań jest wiele to od około trzeciego na jeden akt znów zaczyna się je liczyć do puli, po prostu gracze biorą udział w większej operacji ale są sterowani ręcznie, czy są nadmiernie wykorzystywani.  Powinna istnieć symetria pomiędzy tym co drużyna oczekuje od frakcji a frakcja od drużyny. Jedna przysługa na akt, o poziomie mniejszym lub równym poziomowi relacji, zdaje się odpowiednia jeżeli w ostatnim czasie drużyna z analogicznej pomocy korzystała.
 
 Nieuzasadniona odmowa wykonania zadania, niewykonanie zadania, którego się drużyna podjęła, drobna zniewaga czy obstrukcja działań frakcji skutkuje osłabieniem relacji. Za każdą taką sytuację odejmuje się z puli jedno wykonane zadanie. Jeżeli pula jest pusta to poziom relacji spada o 1 a  w puli znajdzie się tyle przysług ile wynosi nowy poziom relacji.
