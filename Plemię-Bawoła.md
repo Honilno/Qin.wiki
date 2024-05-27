@@ -3,3 +3,9 @@
 Tradycyjne stroje w kolorach niebieskim, czerwonym i purpurowym. 
 
 Yin Ziemia
+
+Najczęściej spotykane nazwy klanów:
+Dorji
+Pema
+Sonam
+Wangmo
