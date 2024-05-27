@@ -13,3 +13,5 @@ Pema
 Sonam
 
 Wangmo
+
+(Wzorowane na Tybecie)
