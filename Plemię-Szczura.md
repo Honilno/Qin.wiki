@@ -3,3 +3,13 @@
 Tradycyjny strój w kolorach zielonych i niebieskich ze złotymi zdobieniami. 
 
 Yang Woda
+
+Najczęściej spotykane nazwy klanów:
+
+Tran
+
+Le
+
+Bui
+
+Ngo
