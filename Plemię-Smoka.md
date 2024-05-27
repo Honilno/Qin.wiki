@@ -10,3 +10,5 @@ Najczęściej spotykane nazwy klanów:
 
 
 Yang Ziemia
+
+(Wzorowane na centralnych chinach)
